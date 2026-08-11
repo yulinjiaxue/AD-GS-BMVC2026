@@ -1,0 +1,38 @@
+# Core PyTorch (CUDA 12.1 build used in our experiments; adjust to match your driver)
+torch>=2.1.0
+torchvision>=0.16.0
+torchaudio>=2.1.0
+
+# 3D Gaussian Splatting rasterizer / voxelizer (built from source, see install)
+# - simple-knn              (submodules/simple-knn)
+# - xray-gaussian-rasterization-voxelization (submodules/xray-gaussian-rasterization-voxelization)
+
+# Image / volume I/O
+opencv-python>=4.10.0
+SimpleITK>=2.4.0
+pydicom>=2.4.0
+tifffile>=2024.8
+imagecodecs>=2024.12
+pyvista>=0.45
+scikit-image>=0.24
+matplotlib>=3.9
+plyfile>=1.1
+
+# Numerics
+numpy>=1.26
+scipy>=1.13
+Cython>=0.29
+
+# Gaussian / projection utilities
+open3d>=0.19
+
+# Training / logging
+tqdm>=4.67
+tensorboard>=2.19
+tensorboardX>=2.6
+PyYAML>=6.0
+
+# Semantic Regularization (MedSAM2 / SAM2)
+hydra-core>=1.3.2
+omegaconf>=2.3
+huggingface_hub>=0.36
